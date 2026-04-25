@@ -1,0 +1,28 @@
+{
+  "slug": "tiktok-ads-playbook",
+  "title": "The 2026 TikTok Ads Playbook",
+  "fileLabel": "2026 TikTok Ads Playbook",
+  "hook": "A tactical TikTok Ads operating manual built for SaaS, professional services, and local businesses running budgets between $300 and $5,000 a month. Vertical fit decision tree (where TikTok wins, where it loses). Spark Ads as the default. Smart+ Lead Gen architecture. Founder-led creative templates with 10 archetypes. Geo-fenced local recipes. Compliance for healthcare and legal. The tracking stack with Pixel + Events API. Funnel math, day 1, day 7, day 30 checklists.",
+  "benefits": [
+    "Vertical fit decision tree: where TikTok wins (medspas, fitness, home services, restaurants, prosumer SaaS), where it struggles (enterprise SaaS, behavioral health, restrictive lawyer jurisdictions). When to skip the platform completely.",
+    "Account architecture by budget: $300, $500, $1K, $3K, $5K monthly tier setups with daily floor, ad group structure, Spark Ads vs In-Feed mix, and the bare-minimum creative count.",
+    "Spark Ads playbook: how to boost organic founder content, how to license creator content, and the 4x conversion lift versus standard In-Feed Ads.",
+    "10 winning 2026 creative archetypes for non-ecommerce verticals, with hook formulas, body templates, and CTA banks. Founder-to-camera, before/after, screen-record demos, customer in their own setting, day-in-the-life, and more.",
+    "Audience + targeting recipes for SaaS, professional services, and local. Interest stacks, behavior signals, lookalike sources, geo-fence radius numbers per vertical.",
+    "Smart+ Lead Gen tactical setup: Instant Forms, Web Forms, Call Ads, Messaging. The 3-5 qualifying questions that filter out junk before the call.",
+    "Compliance + tracking: TikTok health-vertical restrictions tightened in 2026, the no-lookalike-from-patient-list rule, attorney-client implications of testimonials, plus the Pixel + Events API stack with ttclid capture.",
+    "Funnel math worked through, day 1, day 7, day 30 checklists, and the 11 most common TikTok 2026 failures specific to SaaS, services, and local."
+  ],
+  "squeezeBullets": [
+    "Vertical fit decision tree: where TikTok wins (medspas, fitness, home services, prosumer SaaS), where it loses",
+    "Account architecture by budget: $300, $500, $1K, $3K, $5K monthly setups with Spark Ads vs In-Feed mix",
+    "Spark Ads playbook: how to boost organic founder content, how to license creator content, the 4x conversion lift"
+  ],
+  "description": "TikTok averted a US ban on January 22, 2026 with the USDS Joint Venture restructuring. Oracle, Silver Lake, and MGX took managing partner roles. ByteDance retained 19.9% as a minority stake. The recommendation algorithm IP still belongs to ByteDance but is licensed to USDS. Ad serving and policy enforcement now run through US-based infrastructure. Campaign mechanics are unchanged.\n\nWhat actually changed for the operator running TikTok Ads on a small budget in 2026:\n\nSmart+ Campaigns moved from a black box to module-level automation toggles. Symphony Creative Studio embedded in Ads Manager with Dreamina Seedance 2.0 video generation. Spark Ads became the default for non-ecommerce verticals as polished brand creative continues to underperform. Lead generation expanded inside Smart+ to include Instant Forms, Web Forms, Messaging, and Call Ads. Health-vertical compliance enforcement tightened materially through 2026, including audits of lookalikes built from patient lists.\n\nThe enterprise agencies have rewritten their decks. The small-business operator running $30 a day got nothing.\n\nThis playbook is that fix. Eight parts, all tactical, all built for budgets between $300 and $5,000 per month.\n\nPart 1, The 2026 TikTok Reality.\n\nPart 2, Vertical Fit Decision Tree. Where TikTok wins. Where it loses. When to skip the platform.\n\nPart 3, Account Architecture by Budget Tier. $300 to $5K monthly setups with creative floor and Spark vs In-Feed mix.\n\nPart 4, Spark Ads + Creator Strategy. Boosting organic founder content. Licensing creator content. The 4x conversion lift mechanic.\n\nPart 5, Creative Templates. 10 winning 2026 archetypes for non-ecom with hook formulas, body templates, CTA banks.\n\nPart 6, Audience and Targeting Recipes. Interest stacks, behavior signals, lookalike sources, geo-fence radius numbers per vertical.\n\nPart 7, Compliance and Tracking. Health-vertical restrictions, no-lookalike-from-patient-list rule, attorney-client testimonial constraints, Pixel + Events API stack with ttclid.\n\nPart 8, Funnel Math + Day 1, 7, 30 Checklists + 11 Failures.\n\nWritten for solo founders, in-house marketers, and agency operators running TikTok Ads for SaaS, professional services, and local businesses in 2026.\n\nIncluded as a printable PDF and a duplicatable Notion reference.",
+  "emailSubject": "Your 2026 TikTok Ads Playbook is ready",
+  "githubUrl": null,
+  "notionUrl": "https://massiveimpact.notion.site/The-2026-TikTok-Ads-Playbook-34cfb27e663481899038fa2bbc36aa51",
+  "notionIcon": "📱",
+  "isPublished": true,
+  "githubRepo": "tiktok-ads-playbook"
+}
